@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>На валентин💗)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Gravitas+One&family=Oswald:wght@200..700&family=Pacifico&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=DM+Serif+Display:ital@0;1&family=Dancing+Script:wght@400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <audio id="music">
+        <source src="eclipsed-by-melody-yung-kai-blue-lyrics.m4a" type="audio/mpeg">
+    </audio>
+    <p class="way-first">Привет, нажми на карточку в правом углу)</p>
+    <div class="animal-flower"></div>
+    <div class="animal-heart"></div>
+    <div class="next-page"></div>
+    <div class="arrow"></div>
+    <div class="stopbtn"></div>
+        <div class="container">
+            <label>
+            <div class="heart1">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/42/Love_Heart_SVG.svg"></img>
+            </div>
+            <input id="messageState" type="checkbox" style="display:none"/>
+            </label>
+            <div class="message">
+                <h1 style="font-family: Cinzel, serif; font-size: 40px; letter-spacing: 1.2px;">Дорогоя Моя Миледи,</h1>
+                <p> 
+                    <span>
+                        &emsp; Каждый раз, когда я думаю о тебе, понимаю, как невозможно представить мир без тебя. Ты не просто кто-то для меня — ты та, из-за кого мое сердце бьется быстрее, кто делает всё вокруг ярче только своим существованием.
+                    </span>
+                    <br> <br>
+                    <span>
+                        &emsp;  Твоя улыбка, твой смех, то, как ты живешь, как видишь мир — это завораживает. Ты умеешь превращать самые обычные моменты в незабываемые. Честно, я не понимаю, как мне так повезло, что ты есть в моей жизни, но не могу перестать ощущать, что именно тебе место в моем мире.
+                    </span>   
+                    <br> <br>   
+                    <span>
+                        &emsp; Всё в тебе тянет меня к тебе — твой ум, твой взгляд, твоя способность делать даже маленькие вещи особенными. Ты — моя любимая мысль, мое тихое счастье, мое сердце в человеческом обличье.
+                    <br> <br>
+                    <span>
+                        &emsp;  Я просто хочу, чтобы ты знала… в этом огромном мире людей — это всегда ты. Ты стала всем для меня.
+                </p>
+                <br>
+                <div class="sincere">
+                    <p style="font-weight: bold;"> С любовью,</p>
+                    <p>Самиюсуф</p><br>
+                    <p>Нажми на сердечку в кошке)</p>
+                 </div>
+            </div>
+            
+        </div>
+    <div class="scroll-wrapper">
+        <div class="scroll">
+            <div class="scroll-seal">💗</div>
+
+            <div class="scroll-content">
+                <p>
+                <!-- ТЕКСТ ТУТ -->
+                Привет) как ты моя Миледи, поздравляю с валентинкой, я не богач поэтому не смог дать что то дорогое, но я постарался и сделал то что у меня в силах, надеюсь тебе понравится и ты заценишь мой подарок).<br><br>
+                (Теперь нажми на сердечко))
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div>
+      <canvas id="testCanvas" width="550" height="500"></canvas>
+    </div>
+    <!--Окошко для начала-->
+    <div id="modal1" class="modal1  ">
+        <div class="valentine-box1">
+            <div class="scene1">
+            <svg class="heart-frame" viewBox="0 0 200 180">
+                <path d="M90 27 C90 0 0 0 0 60 C0 112.5 90 165 90 165 C90 165 180 112.5 180 60 C180 0 90 0 90 27 Z" />
+            </svg>
+        </div>
+
+            <h2>Ты будешь моей валентинкой? 💗</h2>
+            <button id="agree" class="agree">Конечно🥰</button>
+            <button id="disagree" class="disagree">Отказываюсь😒</button>
+        </div>
+    </div>
+    <div id="modal2" class="modal2">
+            <div class="valentine-box2">
+            <div class="scene2">
+                <svg class="heart-frame2" viewBox="0 0 200 180">
+                    <path d="M90 27 C90 0 0 0 0 60 C0 112.5 90 165 90 165 C90 165 180 112.5 180 60 C180 0 90 0 90 27 Z" />
+                </svg>
+            </div>
+
+                <h2>Урааа!!! Я так рад☺️<br>Теперь вводи своё имя ниже</h2>
+                <input type="text" id="username" placeholder="Сюда...">
+                <button id="startBtn" class="lessgo">Поехали😁</button>
+        </div>
+    </div>
+    <div id="modal3" class="modal3">
+            <div class="valentine-box3">
+            <div class="scene3">
+                <svg class="heart-frame3" viewBox="0 0 200 180">
+                    <path d="M90 27 C90 0 0 0 0 60 C0 112.5 90 165 90 165 C90 165 180 112.5 180 60 C180 0 90 0 90 27 Z" />
+                </svg>
+            </div>
+
+                <h2>Отказ Миледи моя не принимается😁💗<br>Так что вводи своё имя ниже</h2>
+                <input type="text" id="username1" placeholder="Сюда...">
+                <button id="startBtn1" class="lessgo">Поехали😁</button>
+        </div>
+    </div>
+    <div class="scene">
+        <svg class="heart" viewBox="0 0 600 552">
+            <path d="M300,107.77C284.68,55.67,239.76,0,162.31,0C64.83,0,0,82.08,0,171.71C0,350,300,550,300,550C300,550,600,350,600,171.71C600,82.08,535.17,0,437.69,0C360.24,0,315.32,55.67,300,107.77Z"/>
+        </svg>
+     <div class="name"></div>
+    </div>
+
+    <div class="modal4 hidden" id="modal4">
+    <div class="modal-box2">
+        
+
+    <!-- СТОРИС -->
+    <div class="stories">
+    <img src="photo_1_2026-02-14_06-31-03.jpg" class="img-1">
+    <img src="photo_2_2026-02-14_06-31-03.jpg" class="img-2">
+    <img src="photo_3_2026-02-14_06-31-03.jpg" class="img-3">
+    <img src="photo_4_2026-02-14_06-31-03.jpg" class="img-4">
+    <img src="photo_5_2026-02-14_06-31-03.jpg" class="img-5">
+    <img src="photo_6_2026-02-14_06-31-03.jpg" class="img-6">
+    <img src="photo_7_2026-02-14_06-31-03.jpg" class="img-7">
+    <img src="photo_8_2026-02-14_06-31-03.jpg" class="img-8">
+    </div>
+
+    <!-- ДЛИННЫЙ СКРОЛЛ ТЕКСТ -->
+    <div class="scroll-text">
+    <p>
+        Красавица с очеровательными глазами в котрых утонуть можно даже если ты плавец, её волосы длинные и пахнут очень приятно, они мягкие на ощупь, её губы как магнит манят и манят, её щёчки они такие красивые, пухленькие, хочется целовать их без остановки, её ушки, они маленькие, милые как и носик, её шея, белоя и очень привлекательна, её тела, ай ай ай, её фигура, ваии, прелестная, её грудь, талия, спина, её маленькие ручки, светлая кожа, её ягодицы, задняя часть, ваи ваии, её ношки, она идеально. Не стоит думать что мне интересно только тело, это ошибка, я просто описал её внешний вид своими глазами, насколько она прекрасная .
+        Её характер, он трудный, признаю, но это мне нравится, когда она говорит "Да иди ты" или "Ц" доброта её сердце нету предела, её силе нету равного, её заботе и любви нету слов описываюших, она очень преданная, очень дружелюбная, активная, ну как и я, мы оба пошлые, у нас обоих всегда одинаковые мысли, мы как будто созданы ради друг друга, и ИншаАллох так оно и есть мы созданы друг для друга, её капризы, то как она смотрит на меня с страстью, то как она помогает , то как она старается сделать лучшим своё будущее, делает меня влюбляться больше и больше, она тоже знает про религию, она очень понимающая, и прошла через много, я сделаю её счастливой,и ИншаАллох нам суждено быть вместе и зайдём мы в рай вместе Иншааллах, с соизволением Аллаха.
+    </p>
+    </div>
+
+</div>
+</div>
+
+    
+    <script src="https://code.createjs.com/1.0.0/easeljs.min.js" ></script>
+    <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/1524180/codepen-template-1.0.js" ></script>
+    <script
+    src="https://code.jquery.com/jquery-3.1.1.slim.min.js"
+    integrity="sha256-/SIrNqv8h6QGKDuNoLGA4iret+kyesCkHGzVUUV0shc="
+    crossorigin="anonymous" ></script>
+    <script src="./script.js" defer></script>
+</body>
+</html>
